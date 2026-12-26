@@ -1,7 +1,11 @@
-<!-- Banner: James Webb Space Telescope, Carina Nebula "Cosmic Cliffs" (NASA/ESA/CSA, public domain) with typographic overlay -->
-<a href="https://github.com/rishikatla791-spec">
-  <img width="100%" src="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/main/assets/hero.png" alt="Rishi Katla — Building Vormir, an autonomous AI operating system" />
-</a>
+<p align="center">
+  <a href="https://app.vormir.space">
+    <img width="440" src="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/main/assets/vormir-logo.png" alt="Vormir" />
+  </a>
+</p>
+
+<h3 align="center">Rishi Katla</h3>
+<p align="center">Building Vormir, an autonomous AI operating system</p>
 
 <div align="center">
 <a href="https://github.com/rishikatla791-spec?tab=followers"><img src="https://img.shields.io/github/followers/rishikatla791-spec?label=Follow&style=for-the-badge&color=a855f7&labelColor=0d0217&logo=github" alt="Followers" /></a>
@@ -116,10 +120,6 @@ Twenty public repositories — experiments, clones and work in progress.
 </picture>
 
 </div>
-
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/main/assets/footer.png" alt="" />
 
 <div align="center">
 <sub>Open to new opportunities &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rishi-katla">LinkedIn</a></sub>
