@@ -110,9 +110,9 @@ Twenty public repositories — experiments, clones and work in progress.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/output/snake-dark.svg?v=5" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/output/snake.svg?v=5" />
-  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/output/snake-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/output/snake-dark.svg?v=7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/output/snake.svg?v=7" />
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/output/snake-dark.svg?v=7" />
 </picture>
 
 </div>
