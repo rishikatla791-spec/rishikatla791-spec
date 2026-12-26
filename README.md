@@ -101,11 +101,6 @@ Twenty public repositories — experiments, clones and work in progress.
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=rishikatla791-spec&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d0217&title_color=c084fc&text_color=e9d5ff&icon_color=a855f7" alt="GitHub stats" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishikatla791-spec&layout=compact&langs_count=8&hide_border=true&bg_color=0d0217&title_color=c084fc&text_color=e9d5ff" alt="Top languages" />
-
-<br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=rishikatla791-spec&hide_border=true&background=0d0217&stroke=a855f7&ring=c084fc&fire=c084fc&currStreakLabel=c084fc&sideLabels=e9d5ff&dates=8b7aa8&currStreakNum=f3e8ff&sideNums=f3e8ff" alt="Streak" />
 
 </div>
