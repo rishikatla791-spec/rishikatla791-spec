@@ -5,7 +5,7 @@
 
 <!-- ===== HEADER BANNER ===== -->
 <a href="https://github.com/rishikatla791-spec">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0217,50:4c1d95,100:a855f7&height=220&section=header&text=Rishi%20Katla&fontSize=72&fontColor=f3e8ff&fontAlignY=38&desc=Building%20Vormir%20%E2%80%94%20an%20autonomous%20AI%20operating%20system&descSize=18&descAlignY=60&animation=fadeIn" alt="Rishi Katla" />
+  <img width="100%" src="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/main/assets/hero.svg" alt="Rishi Katla — Building Vormir, an autonomous AI operating system" />
 </a>
 
 <!-- ===== TYPING TAGLINE ===== -->
@@ -21,8 +21,8 @@
 <a href="https://www.linkedin.com/in/rishi-katla">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0217" alt="linkedin" />
 </a>
-<a href="https://vormir.space">
-  <img src="https://img.shields.io/badge/vormir.space-a855f7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0d0217" alt="website" />
+<a href="https://app.vormir.space">
+  <img src="https://img.shields.io/badge/Live%20App%20%E2%86%97-a855f7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0d0217" alt="Live app" />
 </a>
 
 </div>
@@ -184,7 +184,7 @@ A polished web build — my first community-starred project.
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:4c1d95,100:0d0217&height=140&section=footer" alt="footer" />
+<img width="100%" src="https://raw.githubusercontent.com/rishikatla791-spec/rishikatla791-spec/main/assets/footer.svg" alt="" />
 
 <sub>⭐ If a project here sparked something, a star means a lot.</sub>
 
