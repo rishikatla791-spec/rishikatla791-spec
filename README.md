@@ -102,20 +102,20 @@ My personal **brand & design system** — colours, palettes, type, icons, motion
 <tr>
 <td width="50%" valign="top">
 
-#### [🔫 Weapon Detection](https://github.com/rishikatla791-spec/weapon_detection)
-A **computer-vision** model that spots weapons in images/video — real-time ML for safety use-cases.
-<br/>
-
-`Python` `Computer Vision` `ML`
-
-</td>
-<td width="50%" valign="top">
-
 #### [🌌 Gaussian Splatting](https://github.com/rishikatla791-spec/Guassian-Splatting)
 Experiments in **3D Gaussian splatting** — turning photos into photoreal, explorable 3D scenes in the browser.
 <br/>
 
 `HTML` `WebGL` `3D Graphics`
+
+</td>
+<td width="50%" valign="top">
+
+#### [📰 AI-Powered News](https://github.com/rishikatla791-spec/AI-Powered-News-)
+A **TypeScript** app that summarises and serves news with AI.
+<br/>
+
+`TypeScript` `AI` `Web`
 
 </td>
 </tr>
@@ -131,11 +131,11 @@ A polished web build — my first community-starred project.
 </td>
 <td width="50%" valign="top">
 
-#### [📰 AI-Powered News](https://github.com/rishikatla791-spec/AI-Powered-News-)
-A **TypeScript** app that summarises and serves news with AI.
+#### [➕ Explore everything »](https://github.com/rishikatla791-spec?tab=repositories)
+20+ public repos — experiments, clones and builds in progress. Always shipping something new.
 <br/>
 
-`TypeScript` `AI` `Web`
+`See all repos →`
 
 </td>
 </tr>
